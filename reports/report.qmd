@@ -114,12 +114,12 @@ for the selected program.
 
 The baseline uses frozen GluFormer embeddings. The selected head also uses the
 glucose management indicator (GMI).
-Both programs run on the original development folds, which were also used during
-head selection. An independent comparison would need held-out participants and
-the same inputs for both programs. Targets are standardized within each training
-fold. Predictions are pooled in these standardized units and correlated with
-observed HbA1c. Prediction stability is one minus the standard deviation of
-Pearson correlations across seeds.
+Both programs run on the development folds used for head selection. Testing
+generalization would require held-out participants. Attributing the score
+difference to head selection would require a controlled comparison with the same
+inputs. Targets are standardized within each training fold. Predictions are
+pooled in these standardized units and correlated with observed HbA1c. Prediction
+stability is one minus the standard deviation of Pearson correlations across seeds.
 
 The replay uses the historical ID normalization. The table compares those groups
 with participant identifiers from the primary archive. Mixed groups contain
@@ -160,3 +160,6 @@ The three CSVs are downloaded directly from the public
 pinned to commit `0bdaed9f16e0b9c7172c6fe5573e7e15f8f0ecac` with the same recorded checksums.
 The primary Shanghai archive is also pinned in `metadata/data_sources.tsv`.
 The upstream encoder and work are credited in LICENSE and NOTICE.
+
+The original report text and figures use the
+[Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0).
