@@ -9,8 +9,8 @@ authors:
     orcid: "https://orcid.org/0009-0007-9124-7349"
 license: Apache-2.0
 repository-code: "https://github.com/AzamatUzdenov/GluFormer-OpenEvolve-Capstone"
-version: 0.1.1
-date-released: "2026-11-11"
+version: 0.1.2
+date-released: "2026-12-02"
 references:
   - type: software
     title: "GluFormer-OpenEvolve"
